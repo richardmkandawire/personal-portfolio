@@ -117,30 +117,40 @@ GitHub Pages URL: https://richardmkandawire.github.io/personal-portfolio/
 
 ## Featured Projects
 
-1. Secure Digital Communication Platform
+1. Nthaka Pulse Website
+   - A responsive brand website for a Malawi-based land-focused company that brings agriculture, intelligence and innovation together.
+   - Technologies: HTML5, CSS3, Vanilla JavaScript
+   - GitHub: [Repository](https://github.com/richardmkandawire/Nthaka-Pulse)
+
+2. Secure Digital Communication Platform
    - A secure communication and document-sharing system designed for authorized personnel in public institutions.
    - Technologies: React, Python, Django REST Framework, MySQL
    - GitHub: [Frontend](https://github.com/richardmkandawire/Secure-Digital-Communication-Platform-Frontend) | [Backend](https://github.com/richardmkandawire/Secure-Digital-Communication-Platform-Backend)
 
-2. GUI Email Sender Application
+3. GUI Email Sender Application
    - A desktop application that simplifies the process of composing and sending emails through an intuitive interface.
    - Technologies: Python, Tkinter, SMTP
    - GitHub: [Repository](https://github.com/richardmkandawire/GUI-Email-Sender-Application)
 
-3. Inventory Control System
+4. Inventory Control System
    - A system used to manage stock levels, track inventory, and generate reports.
    - Technologies: Python, Database
    - GitHub: [Repository](https://github.com/richardmkandawire/Inventory-Control-System)
 
-4. Student Management System
+5. Student Management System
    - A record management platform for handling student and academic information efficiently.
    - Technologies: Web development, Database
    - GitHub: [Repository](https://github.com/DMI-BSC-15/student-management-system)
 
-5. Dream Gadgets Store
+6. Dream Gadgets Store
    - A full-stack e-commerce platform for discovering, comparing and purchasing gadgets, with carts, customer accounts, wishlists, mobile-money checkout and order management.
    - Technologies: React, Vite, JavaScript, Python, Django REST Framework, SQLite
    - GitHub: [Repository](https://github.com/richardmkandawire/Dream-Gadgets-Store)
+
+7. Person Portfolio App
+   - A dedicated personal portfolio application repository.
+   - Status: Repository created; implementation is in progress.
+   - GitHub: [Repository](https://github.com/richardmkandawire/Person-Portfolio-app)
 
 ## Personal Brand and Assets
 
