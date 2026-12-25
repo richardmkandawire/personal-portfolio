@@ -692,6 +692,10 @@ th {
   background: linear-gradient(135deg, #132d46, #4cc9f0);
 }
 
+.visual-six {
+  background: linear-gradient(135deg, #ff9966, #ff5e62);
+}
+
 .about-highlights {
   margin-top: 1.5rem;
 }
